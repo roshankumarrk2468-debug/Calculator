@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    text-align: center;
+    margin: 20px;
+}
+
+.calc{
+    height: 500px;
+    width: 350px;
+    background-color: black;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 3px;
+    
+    /* grid-template-rows: repeat(100px,1fr); */
+}
+
+#ansBox{
+    grid-column: 1/5;
+    text-align: right;
+}
+
+.boxA{
+    grid-column: 1/3;
+}
+
+.box{
+    border-radius: 10px;
+    font-size: x-large;
+    font-weight: 600;
+    
+}
+
+.boxA, .boxB{
+    background-color: grey;
+}
+
+.boxC, .boxG, .boxK, .boxO, .boxS{
+    background-color: orange;
+}
